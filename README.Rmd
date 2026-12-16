@@ -20,7 +20,7 @@ citations and references. This is huge for me as
 [macdown](https://github.com/paezha/macdown) simply generated the
 references based in the citation labels. This was eye-opening because of
 how simple it was when I had everything installed and up and running.
-The final literature review output can be found under \_book in this
+The final literature review output can be found under **"_book"** in this
 repository. It is in pdf file format.
 
 ## Key Installs (for Paezha)
