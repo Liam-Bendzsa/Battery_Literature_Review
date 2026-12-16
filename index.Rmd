@@ -1,0 +1,198 @@
+---
+title: 'Decreasing Capacity Fade of LFP/Graphite Pouch Cells Using New Additive Combinations and Mixed Salts'
+author: 'Liam G. Bendzsa'
+date: 'April 2026'
+university: 'Dalhousie University'
+faculty: 'Faculty of Science'
+department: 'Earth and Environmental Sciences'
+subject: 'Environmental Science, Chemistry'
+supervisor: 'Dr. Michael Meztger, William Black'
+bdegree: 'B.Sc.' # Bachellor's Degree
+mdegree: ''   # Master's Degree (if any)
+degree: 'Honours of Environmental Science'
+copyright: 'Liam G. Bendzsa'
+
+knit: bookdown::render_book
+site: bookdown::bookdown_site
+
+output:
+  macdown::thesis_pdf: default 
+  keep_tex: true
+   
+abstract: |
+  Reliable grid energy storage is essential to energy electrification. Current batteries cannot be produced to meet carbon neutral goals. One method to reduce battery emissions is to improve battery lifetime. Using Lithium Iron Phosphate (LFP) cells, the market dominant battery chemistry for Li-Ion, we attempt to improve battery lifetime by changing additive compounds and salt mixtures in the cell’s electrolyte. Cells were received dry as 40-20-35 mm sized pouch cells, and were filled with electrolyte, containing several electrolyte additive formulations, including novel, unpublished additives. Cells underwent a first formation cycle at 40°C, and were then subjected to a reference performance test (RPT) which involved short-term cycling at 20°C and long-term storage at 55°C. Several cells were also tested using long-term cycling at 70°C. Temperature is variable in this study as low temperatures typically cause lithium plating, whereas high temperatures cause internal resistance growth as a result of solid electrolyte interphase growth. Non-destructive measurements of resistance to charge transfer (Rct, i.e., internal resistance) were taken in between each RPT and storage cycle. These data were used to determine correlation between capacity fade and increasing Rct. Additives were then compared to benchmark cells of well-studied electrolyte composition; both in terms of capacity retention and Rct growth. Successful additive combinations retain 2–4% more normalized capacity over comparator cells, increase absolute capacity by 5–15 mAh per cell, and decrease initial Rct in well tested solvent blends. Specifically, Di-fluoroethylene carbonate (DiFEC) proved to be an excellent co-additive to vinylene carbonate (VC) at high temperature cycling retaining more normalized capacity and having more absolute capacity than VC alone, while 4,5-bis(2,2-dioxo-1,3,2-dioxathiolan-4-yl)-1,3-dioxolan-2-one (ECBisDTD) proved to be excellent on storage conditions, retaining ~98% capacity after 1,512 hours of storage. The additive 4-(2,2-dioxo-1,3,2-dioxathiolan-4-yl)-1,3,2-dioxathiolane 2,2-dioxide (BisDTD) proved to be both excellent at high temperature cycling and RPT, retaining ~96% capacity over RPT, and substantially increasing the absolute capacity of cells with VC as the sole additive. Thus, several additives have the potential to increase efficiency and energy density of battery systems by improving both their lifetime and lifetime energy output.
+  
+Keywords: Electrolyte; Additive; Capacity Fade; Electrochemical Cell; Battery; Lithium-Ion
+
+# Note that a tab is needed on the line after the `|`. Subsequent paragraphs need to be indented too.
+
+# Specify the location where the bibliography file is found below
+bibliography: bib/hon-ref.bib
+# Download your specific csl file and refer to it in the line below.
+csl: csl/apa.csl
+lot: true
+lof: true
+editor_options: 
+  markdown: 
+    wrap: 72
+---
+
+```{=html}
+<!--
+Above is the YAML (YAML Ain't Markup Language) header that includes a lot of 
+metadata used to produce the document.  Be careful with spacing in this header!
+
+If you'd prefer to not include a Dedication, for example, simply delete the section entirely, or silence them (add # before each line). 
+
+If you have other LaTeX packages you would like to include, delete the # before header-includes and list the packages after hyphens on new lines.
+
+If you'd like to include a comment that won't be produced in your resulting file enclose it in a block like this.
+
+If you receive a duplicate label error after knitting, make sure to delete the index.Rmd file and then knit again.
+-->
+```
+
+```{r include_packages, include = FALSE}
+# This chunk ensures that the macdown package is
+# installed and loaded. This macdown package includes
+# the template files for the thesis.
+if(!require(remotes))
+  install.packages("remotes", repos = "http://cran.rstudio.com")
+if(!require(macdown))
+  remotes::install_github("paezha/macdown")
+library(macdown)
+```
+
+```{=html}
+<!--
+The acknowledgements, preface, dedication, and abstract are added into the PDF
+version automatically by inputting them in the YAML at the top of this file.
+-->
+```
+
+```{=html}
+<!-- The {.unnumbered} option here means that the introduction will be 
+"Chapter 0." You can also use {-} for no numbers on chapters.
+-->
+```
+
+# List of Abbreviations {.unnumbered}
+
+*In order of appearance*:
+
+LFP = Lithium Iron Phosphate (LiFePO4)
+
+RPT = Reference Performance Test
+
+Rct = Resistance to charge transfer
+
+GHG(s) = Greenhouse Gas(es)
+
+IPCC = Intergovernmental Panel on Climate Change
+
+GWP = Global Warming Potential
+
+NMC = Nickel Manganese Cobalt (NixMnyCoz, where x + y + z = 1)
+
+Li$^+$ = Lithium ion
+
+SEI = Solid Electrolyte Interphase
+
+AG = Artificial/Synthetic Graphite
+
+C = Current (rate): 1C is a 1-hour charge from 0% to 100%, C/3 is 3
+hours.
+
+EIS = Electrochemical Impedance Spectroscopy
+
+qNMR = Qualitative Nuclear Magnetic Resonance
+
+EOL = End of Life
+
+GC-MS Gas Chromatography-Mass Spectrometry
+
+$\mu$XRF = Micro X-Ray Fluorescence Spectroscopy
+
+Ar = Argon
+
+M = Molarity
+
+FCE = First Cycle Efficiency
+
+STO = Storage
+
+CCCV = Constant Current, Constant Voltage
+
+\newpage
+
+**Compounds:**
+
+*Solvents:*
+
+EC = Ethylene carbonate, or1,3-dioxolan-2-one
+
+EMC = Ethyl methyl carbonate
+
+DMC = Dimethyl carbonate
+
+MA = Methyl acetate \newline
+
+*Salts:*
+
+LiFSI = Lithium bis(fluorosulfonyl)imide
+
+LiPF$_6$ = Lithium hexafluorophosphate \newline
+
+*Additives:*
+
+VC = Vinylene carbonate, or 1,3-dioxol-2-one
+
+FEC = Fluoroethylene carbonate, or 4-fluoro-1,3-dioxolan-2-one
+
+DiFEC = Di-fluoroethylene carbonate, or
+(4R,5S)-4,5-difluoro-1,3-dioxolan-2-one
+
+PES = prop-1ene-1,3-sultone, or 5H-oxathiole 2,2-dioxide
+
+LFO = Lithium difluorophosphinate
+
+DTD = Ethylene sultone, or 1,3,2-dioxathiolane 2,2-dioxide
+
+BisDTD = 4-(2,2-dioxo-1,3,2-dioxathiolan-4-yl)-1,3,2-dioxathiolane
+2,2-dioxide
+
+ECBisDTD = 4,5-bis(2,2-dioxo-1,3,2-dioxathiolan-4-yl)-1,3-dioxolan-2-one
+
+LiTFOP = Lithium tetrafluoro oxalate phosphate
+
+TAP = Triallyl phosphate, or 3-bis(prop-2-enyl)phosphorylprop-1-ene
+
+```{=html}
+<!-- 
+If you're still on the fence about using _R Markdown_, check out the resource
+for newbies available at <https://rbasics.netlify.com>. 
+-->
+```
+
+```{=html}
+<!-- 
+Having your code and commentary all together in one place has a plethora of 
+benefits!
+-->
+```
+
+```{=html}
+<!--
+
+BEGINNING HERE ADD THE DOCUMENTS THAT CONFORM THE MAIN BODY OF THE THESIS
+
+-->
+```
+
+```{r eval=!knitr::is_latex_output(), child=here::here("01-chap1.Rmd")}
+
+```
+
+```{r eval=!knitr::is_latex_output(), child=here::here("99-references.Rmd")}
+
+```

@@ -1,0 +1,225 @@
+```{=html}
+<!--
+This is for including Chapter 1.  Notice that it's also good practice to name your chunk.  This will help you debug potential issues as you knit.  The chunk above is called intro and the one below is called chapter1.  Feel free to change the name of the Rmd file as you wish, but don't forget to change it here from chap1.Rmd.
+-->
+```
+
+```{=html}
+<!--
+The {#rmd-basics} text after the chapter declaration will allow us to link throughout the document back to the beginning of Chapter 1.  These labels will automatically be generated (if not specified) by changing the spaces to hyphens and capital letters to lowercase.  Look for the reference to this label at the beginning of Chapter 2.
+-->
+```
+
+# Literature Review {#chap1}
+
+## Overview
+
+This literature review will start broad at the need for reduced emission
+battery systems, LFP chemistry and liquid electrolyte, then will narrow
+to replicable, precise methods found in the literature to ensure maximum
+comparability between this thesis and other research. First, battery
+systems are too high emitting (from production) at the moment; GWP must
+be reduced if renewables are to replace fossil fuel energy production
+sources. Second, using the most sustainable and economic cell
+chemistries (i.e., LFP) reduces emissions from Li-ion battery systems.
+Third, cell aging is the mechanism which determines the capacity fade of
+the cell; this happens by way of SEI growth and lithium plating in LFP
+cells, causing lithium inventory loss (cell failure). Last, the
+described methods of analysis tell the story of where and how cells age.
+This is important data to retrieve as it informs researchers how to
+improve cells further. Thus, this review spans from the great need for
+effective, low-carbon energy storage systems, right to the exact methods
+researchers in the field use to test and analyze their cells, thereby
+getting closer to battery storage that can out-compete fossil fuels on
+the market.
+
+## The Need for Effective Energy Storage Systems
+
+Renewable energy sources are mainly intermittent and heavily rely on
+battery storage systems to provide constant and stable electricity;
+however, these systems’ GWP—mainly from production—is currently too high
+to be competitive with fossil fuel energy alternatives, specifically
+natural gas. This is evidenced by the fact that battery systems improve
+the stability and reliability of on-grid renewables
+[@poullikkasComparativeOverviewLargescale2013;
+@sadhukhanInDepthLifeCycle2021]. However, battery systems must improve in
+performance to be competitive with natural gas [@banosOptimizationMethodsApplied2011; @yangBatteryEnergyStorage2018]. An essential component of improved battery system
+performance is improving electrochemical cell lifetime [@sadhukhanInDepthLifeCycle2021; @wangApplicationEnergyStorage2022; @zhaoComparativeLifeCycleAssessment2019], which
+reduces carbon emissions per unit energy, bringing battery systems’
+lifetime emissions under that of natural gas [@sadhukhanInDepthLifeCycle2021]. Additionally, recycling battery and cell components will also be
+critical in the near future—mentioned for its vital importance, though
+not a focus of this thesis [@poullikkasComparativeOverviewLargescale2013; @sadhukhanInDepthLifeCycle2021; @yangBatteryEnergyStorage2018]. As such, there is a clear consensus that
+battery systems are both necessary and must improve in lifetime to
+secure a just energy transition and a low GHG emitting future.
+
+## Why LFP Chemistries Matter
+
+LFP-chemistry electrochemical cells are more sustainable than other
+lithium chemistries, making them ideal to support low emission futures.
+LFP chemistries are more cost effective than other chemistries, due to
+being: 1) More sustainable than alternative lithium chemistries [@larcherGreenerMoreSustainable2015]. 2) Thermally safer and less volatile than other
+lithium chemistries [@brandElectricalSafetyCommercial2013; @eldesokyImpactGraphiteMaterials2021; @joshiSafetyLithiumIonCells2020; @srinivasanReviewThermalSafety2020]. Other abundant chemistries, such as
+Na-ion, also show promise in lifetime—greater than LFP in some cases—but
+lack energy density of Li-ion cells [@adelhelmLithiumSodiumCell2015; @hijaziCanLayeredOxide2024; @larcherGreenerMoreSustainable2015]. Thus, LFP chemistries are more
+popular due to their cost per unit energy, which is driven by their
+thermal stability and sustainable materials. However, alternate
+chemistries such as Na-ion have high potential if energy density can
+improve similarly to the improvements of LFP chemistries.
+
+## Cell Aging
+
+Cells age in various ways and understanding this process is essential to
+cell health (aging causes capacity loss), and active experimentation.
+Calendar aging of cells is provoked by several factors [e.g., SEI Growth
+and Lithium Plating] [@gauthierHowDepthDischarge2022], but temperature is a key
+one. Generally, the higher the temperatures the faster the decomposition
+of the cell [@alipourReviewTemperatureDependentElectrochemical2020; @edgeLithiumIonBattery2021], but this can also
+be used in the researcher’s favour as higher temperatures provide lower
+resistance and allow faster analysis of cell lifetime [@gauthierHowDepthDischarge2022]. Additionally, current rates (known as C-rates) are also a factor
+in aging. Generally, the higher the rate the faster the cell components
+will fail in various ways, the most pertinent to this thesis being
+lithium plating [@blackUnderstandingCapacityLoss2025; @edgeLithiumIonBattery2021; @gauthierHowDepthDischarge2022]. Thus, temperature causes faster aging, yet this can be a good
+thing when researchers want to test cells in a timely manner and is
+necessary when considering all possible conditions which a cell may be
+subject to outside of a lab environment.
+
+### SEI Growth (High Temperature)
+
+SEI growth (in excess; post-formation) is a key marker for LFP cell
+aging and component degradation, and it is especially prominent at high
+temperatures. LFP cells generally do not see as much impedance growth
+(i.e., internal resistance growth due to other factors), another common
+mode of degradation, as compared to NMC cell chemistries [@blackUnderstandingCapacityLoss2025]. Thus, breakdown of LFP cells can be attributed to the SEI
+continuing to grow [@savoyeImpactPeriodicCurrent2012], further aggravated by
+temperature [@alipourReviewTemperatureDependentElectrochemical2020; @edgeLithiumIonBattery2021; @fleckensteinCurrentDensityState2011]. Permanent capacity losses stem from Li+ inventory loss,
+since lithium components build the SEI [@singleIdentifyingMechanismContinued2018; @wangReviewModelingAnode2018]. The less lithium to facilitate, the smaller the cell
+capacity becomes [@blackUnderstandingCapacityLoss2025; @singleIdentifyingMechanismContinued2018; @wangReviewModelingAnode2018]. Thus, one of the main ways LFP cells lose capacity is
+through the continued growth of the SEI, a problem which is especially
+prevalent at high temperatures. It is essential, then, that cells are
+tested at high temperatures as the world offers many places with hot
+climates and battery systems heat as they charge and discharge energy.
+
+### Lithium Plating (Low Temperature)
+
+At lower temperatures, the main cause of capacity loss and cell aging is
+lithium plating, again resulting in Li+ inventory loss. Lithium plating
+describes when reactive lithium accumulates on the negative electrode
+and occurs when the potential of the electrode is near to that of
+lithium deposition—often happens at colder temperatures [@alipourReviewTemperatureDependentElectrochemical2020]. This leads to a decrease in cyclable material, known as lithium
+inventory loss, and increases cell resistance through depletion of the
+electrolyte by the plated lithium [@petzlLithiumPlatingCommercial2015]. Plated lithium
+is also a serious safety hazard [@alipourReviewTemperatureDependentElectrochemical2020; @petzlLithiumPlatingCommercial2015], being known to cause internal short-circuits [@petzlLithiumPlatingCommercial2015]
+and even thermal runaway [@alipourReviewTemperatureDependentElectrochemical2020]. However, @petzlLithiumPlatingCommercial2015 suggests that some capacity loss from lithium plating is
+recoverable. Thus, it is important to test cells with colder
+temperatures, such that they are not only good at higher temperatures
+but remain functional at lower temperatures as well. This provides
+balanced cells that can hopefully be useful, and safely operate, in a
+broad range of conditions.
+
+*Note.* @alipourReviewTemperatureDependentElectrochemical2020 actually points out a stringent lack of
+research into colder temperature testing. In the author’s opinion, this
+is probably why Canadians do not have cold-optimized electric vehicles
+as of yet.
+
+## Reference Performance Testing (RPT)
+
+The use of the RPT in cell testing procedure provides a comprehensive
+baseline for effective cells at both lower and higher temperatures.
+Having regular RPTs is the industry standard as it provides a snapshot
+look at a cell’s health metrics at standard intervals [@dubarryPerspectiveCommercialLiion2020]. Research done at Dalhousie university has shown that this is an
+effective benchmarking test for the very best NMC cells, especially when
+the main testing (Storage) is done at higher temperatures and RPTs are
+done at lower temperatures [@harlowWideRangeTesting2019]. As such, RPTs are a
+comprehensive way to analyze cell health periodically, and specific RPT
+protocol used in this thesis has been used to test NMC cells that could
+power a vehicle 1.6 million km [see @harlowWideRangeTesting2019]. It is then
+important to test LFP cells in the same way to garner an accurate
+comparison.
+
+## Additive Compounds
+
+Various additive compounds have proven to be effective in increasing
+cell lifetime. However, finding new compounds is difficult and few
+large-scale comparisons of additives are performed. VC has been
+extensively tested in LFP/graphite (many types) cells [@azamImprovingUnderstandingLifetime2025; @blackUnderstandingCapacityLoss2025], NMC cells [@liDevelopmentElectrolytesSingle2018; @maEditorsChoiceHindering2019; @songSystematicStudyElectrolyte2021], and Na-ion cells [@hijaziCanLayeredOxide2024], and has
+proven to be an effective additive especially at higher weight-to-weight
+percentages [@azamImprovingUnderstandingLifetime2025; @blackUnderstandingCapacityLoss2025]. Other compounds
+such as LFO, FEC, and DTD have also been tested [@harlowWideRangeTesting2019; @songSystematicStudyElectrolyte2021], sometimes in combination with VC [@songSystematicStudyElectrolyte2021], but only in NMC cells. Moreover, ECBisDTD and BisDTD have been
+tested in NMC cells [called CBD; see @zhangAdditiveCarbonateSulfateHybrid2025], but never in
+LFP cells. There are few large-scale studies of additive compounds [such
+as @songSystematicStudyElectrolyte2021] largely due to the fact that additives are found
+by trial and error, which @zhuMultifunctionalElectrolyteAdditives2024 describes as “extremely
+time-consuming.” Therefore, while many of this thesis’s additives are
+known, some have never been tested before, and others, despite being
+known and tested, have never been tested in combination with
+co-additives. Co-additive studies have also been centred around NMC
+chemistries, not LFP chemistries. Figure A.1 shows structures of
+specifically referenced additives (their IUPAC names are too long to
+list exhaustively here; see Abbreviations).
+
+## Analysis Techniques
+
+Following techniques prescribed in the literature is essential to
+produce comparative results that are easily understood, and certain
+techniques need not be complicated or expensive to offer critical
+metrics. Methodological guides have been published on standard procedure
+in the field [@dubarryPerspectiveCommercialLiion2020; @gunterStateArtLithiumIon2022; @oberacherMassSpectrometricMethods2015]. Additionally, cells and electrolytes can be
+simply prepared following @azamImprovingUnderstandingLifetime2025 and @gauthierHowDepthDischarge2022. @aikenApparatusStudySitu2014 also propose using the Archimedes principle
+of displacement to measure the in-situ gas evolution in pouch cells
+(increases in volume can be attributed to gases, essentially). This
+thesis will, then, be following well established methods of cell
+analysis. In particular, cells and electrolyte will be prepared using
+established methods [@azamImprovingUnderstandingLifetime2025; @gauthierHowDepthDischarge2022] and
+@aikenApparatusStudySitu2014 methods for gas measurements will be followed
+exactly, using the same experimental device setup.
+
+### Electrochemical Impedance Spectroscopy (EIS)
+
+Including EIS as a form of analysis provides valuable information about
+cell health over time, primarily by providing a cell’s charge transfer
+resistance, which, in a LFP cell, is taken to be the SEI’s resistance to
+lithium transfer. Impedance (resistance) growth due to a thickening SEI
+can be a major factor in electrochemical aging [@edgeLithiumIonBattery2021; @fleckensteinCurrentDensityState2011; @gauthierHowDepthDischarge2022], especially in LFP
+chemistries. EIS is a widely used and established method that allows for
+analysis of cell health due to increased resistance; an important point
+of comparison [@aikenLiNi05Mn03Co022022; @azamImprovingUnderstandingLifetime2025; @fleckensteinCurrentDensityState2011; @meddingsApplicationElectrochemicalImpedance2020]. Charge transfer resistance will also
+cause lithium plating and can be tested for using EIS [@petzlLithiumPlatingCommercial2015]. This is important in conjunction with $\mu$XRF when determining
+mechanisms of cell failure (rollover). EIS is thus an effective and
+non-destructive method of acquiring cell health metrics while the cell
+is still functioning, and an important step in determining when and why
+cells will lose capacity [for further EIS information, see @meddingsApplicationElectrochemicalImpedance2020].
+
+### Quantitative Nuclear Magnetic Resonance (qNMR)
+
+Quantitative NMR is a reliable and proven way to analyze electrolyte
+components and aging at end of life (EOL). It is a proven method to
+analyze carbonate solvents and lithium salts [@azamImprovingUnderstandingLifetime2025; @campionSuppressionToxicCompounds2004; @campionThermalDecompositionLiPF6Based2005]. Additionally, H$^1$, F$^{19}$, and C$^{13}$ scans provide
+insight into electrolyte degradation products [@azamImprovingUnderstandingLifetime2025; @wiemers-meyerMechanisticInsightsLithium2016]. Thus, NMR testing is a good inclusion when
+determining why certain electrolyte blends are better or worse than
+others because the results can clearly show degradation products [for a
+basic explanation of NMR, see @IntroductionNMR2013].
+
+### Gas Chromatography Mass Spectrometry (GC-MS)
+
+GC-MS is another method of analysis that is effective at identifying
+electrolyte degradation products. GC-MS has been used to identify
+organic degradation products in carbonate-based electrolytes [@azamImprovingUnderstandingLifetime2025; @grutzkeSupercriticalCarbonDioxide2014; @weberIdentificationAlkylatedPhosphates2015]. GC-MS is also
+useful for seeing phosphate-based degradation products from the salt
+lithium hexafluorophosphate [LiPF$_6$; @schultzSeparationQuantificationOrganic2015]. Therefore,
+GC-MS is another established choice of method that has proven results.
+Along with NMR, GC-MS is particularly useful when changing small aspects
+of a large batch of cell and testing all of them to see any affected
+differences [see @GasChromatographyMass for a basic practicum of GC-MS].
+
+### Micro-X-Ray FluorescenceSpectroscopy ($\mu$XRF)
+
+Micro-XRF is a viable tool for detecting the presence of deposited
+elements, specifically on the graphite (negative) electrode. Generally,
+$\mu$XRF has been used as a non-destructive tool in many fields under
+the umbrella of geology to detect various trace elements in samples
+[@daviesMicroXRFCoreScanning2015; @rothwellMicroXRFStudiesSediment2015]. It is an established
+use for electrochemical cells is detecting iron deposition on the
+graphite electrode [@azamImprovingUnderstandingLifetime2025; @blackUnderstandingCapacityLoss2025; @gauthierHowDepthDischarge2022]. It is thus appropriate, in the analysis of LFP/AG cells, to
+include $\mu$XRF as an analysis method and is very valuable in cell work
+due to its non-destructive scanning procedure [for a book chapter on
+$\mu$XRF, see @rothwellMicroXRFStudiesSediment2015].
