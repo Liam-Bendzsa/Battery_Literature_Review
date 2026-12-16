@@ -2,14 +2,14 @@
 title: "README"
 author: "Liam Bendzsa"
 date: "`r Sys.Date()`"
-output: html_document
+output: github_document
 ---
 
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = TRUE)
 ```
 
-## Start Here
+## Welcome
 
 The purpose of this repository is to port over my undergraduate thesis
 to Git/Github using R Markdown. Now, I have only begun to do this. As of
